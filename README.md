@@ -2,6 +2,8 @@
 
 Managitor is a web application for small and mid-sized tyre, battery and car service companies. Staff use it for customer requests, appointments, quotes, orders, stock across branches, daily sales and workshop jobs. I design and develop it.
 
+**In use in Turkey.** The first version runs the daily work of Merkez Servis, an authorised Fiat service in İzmir. The new version, which this repository is taken from, is being set up for Eren Otomotiv, a tyre and battery dealer in İzmir. I also built [both companies' websites](https://github.com/onurbayer00/business-websites).
+
 **[Open the demo](https://onurbayer00.github.io/managitor-showcase/)**: nothing to install. Pick one of four people on the first screen; everything you change stays in your browser.
 
 This repository is a reduced version for my portfolio. The company, people, prices and phone numbers in it are invented.
@@ -57,7 +59,7 @@ React 19, Vite, Tailwind CSS 4, Supabase (PostgreSQL, Auth, Storage), Vitest. Ch
 
 ## What is not here
 
-The product also has accounting modules, data import from Excel and a module made for one customer. They are left out, together with all customer configuration.
+The product also has accounting, data import from Excel and other modules. They are left out, together with all customer configuration.
 
 ## Glossary
 
