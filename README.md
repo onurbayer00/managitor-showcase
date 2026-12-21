@@ -2,6 +2,8 @@
 
 Managitor is a web application for small and mid-sized tyre, battery and car service companies. Staff use it for customer requests, appointments, quotes, orders, stock across branches, daily sales and workshop jobs. I design and develop it.
 
+**[Open the demo](https://onurbayer00.github.io/managitor-showcase/)**: nothing to install. Pick one of four people on the first screen; everything you change stays in your browser.
+
 This repository is a reduced version for my portfolio. The company, people, prices and phone numbers in it are invented.
 
 ![Dashboard with today's sales, appointments, open orders and branch totals](docs/dashboard.png)
@@ -16,7 +18,7 @@ npm run dev     # http://localhost:5173
 npm test
 ```
 
-There is no backend to set up. Without a Supabase project the app runs on generated demo data that stays in your browser. On the first screen, pick one of four people to see what each role can do.
+There is no backend to set up. Without a Supabase project the app runs on generated demo data that stays in your browser. Each of the four people on the first screen has a different role.
 
 ## How it works
 
