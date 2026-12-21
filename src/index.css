@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/inter-tight";
+
+/* Managitor: siyah–beyaz. Renk yalnız durum bildirir (iyi / kötü / uyarı) ve her zaman yazıyla birlikte. */
+@theme {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Inter Tight Variable", "Inter Variable", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+
+  --color-zemin: #f6f6f3;
+  --color-yuzey: #ffffff;
+  --color-yuzey-2: #f1f1ed;
+  --color-cizgi: #e4e4df;
+  --color-cizgi-2: #d3d3cd;
+  --color-yazi: #0b0b0b;
+  --color-yazi-2: #2b2b29;
+  --color-soluk: #62625c;
+  --color-silik: #8e8e87;
+
+  --color-kenar: #0b0b0b;
+  --color-kenar-2: #1c1c1b;
+  --color-kenar-cizgi: #262625;
+  --color-kenar-yazi: #f4f4f2;
+  --color-kenar-soluk: #a3a39d;
+
+  --color-iyi: #116b2a;
+  --color-iyi-zemin: #e7f2ea;
+  --color-kotu: #b42323;
+  --color-kotu-zemin: #f8e9e8;
+  --color-uyari: #7f5200;
+  --color-uyari-zemin: #f7efdc;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  @apply bg-zemin text-yazi font-sans antialiased;
+  font-size: 14px;
+  line-height: 1.45;
+}
+:focus-visible {
+  outline: 2px solid var(--color-yazi);
+  outline-offset: 2px;
+}
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+/* Rakamlar Inter'in eş aralıklı rakamlarıyla yazılır; kod yazı tipi (mono) kullanılmaz. */
+
+/* Girdi alanları — components katmanında; pl-9 gibi yardımcı sınıflar bunu ezebilsin */
+@layer components {
+.girdi {
+  @apply h-10 w-full rounded-lg border border-cizgi-2 bg-yuzey px-3 text-[14px] text-yazi transition-colors placeholder:text-silik hover:border-silik focus:border-yazi focus:outline-none;
+}
+textarea.girdi {
+  @apply h-auto min-h-20 py-2;
+}
+select.girdi {
+  @apply appearance-none bg-[length:12px] bg-[right_12px_center] bg-no-repeat pr-8;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' fill='none' stroke='%2362625c' stroke-width='1.6'/%3E%3C/svg%3E");
+}
+}
+
+dialog::backdrop {
+  background: rgb(11 11 11 / 0.45);
+}
+
+@media print {
+  .yazdirma {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+  @page {
+    margin: 12mm;
+  }
+}
+
+/* Pencere açılınca odak pencerenin kendisindedir; çevresine halka çizilmez */
+dialog:focus-visible {
+  outline: none;
+}
